@@ -4,7 +4,7 @@ title: Centurion
 
 ## Mac Apple Silicon
 
-[Unduh Centurion V1.0.7 untuk Mac seri M (25.6 MB)](Centurion-1.0.7-Mac-arm64.dmg)
+[Unduh Centurion V1.0.8 untuk Mac seri M (25.8 MB)](Centurion-1.0.8-Mac-arm64.dmg)
 
 1. Jika sudah memakai Centurion, buat backup lengkap lalu tutup versi lama dengan **Command + Q**.
 2. Buka file DMG, seret **Centurion** ke **Applications** dan pilih **Replace** jika diminta.
